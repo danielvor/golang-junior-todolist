@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <meta name="description" content="Um gerenciador simples e minimalista feito em Go.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+            <p>Seu gerenciador simples e minimalista</p>
+        </header>
+
+        <form id="task-form" class="task-form">
+            <input type="text" id="task-input" placeholder="O que você precisa fazer?" required>
+            <button type="submit" class="btn-primary">Adicionar</button>
+        </form>
+
+        <ul id="task-list" class="task-list">
+            <!-- Tarefas serão injetadas aqui via JS -->
+        </ul>
+    </div>
+
+    <footer class="disclaimer">
+        <p>Projeto de nível júnior focado nos fundamentos da linguagem <strong>Go</strong> (sem frameworks). Frontend
+            Vanilla <em>Glassmorphism</em>.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
